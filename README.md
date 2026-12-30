@@ -95,4 +95,6 @@ The project includes separate scripts for:
 
 ## Author
 
-AI Research Assistant Portfolio Project
+**Arvind Bhagat**
+
+GitHub: https://github.com/arvindbhagat21
