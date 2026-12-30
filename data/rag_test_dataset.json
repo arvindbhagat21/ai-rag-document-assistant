@@ -1,0 +1,22 @@
+[
+    {
+        "question": "What is Retrieval-Augmented Generation?",
+        "expected_answer": "RAG combines information retrieval with large language models. It retrieves relevant information from external documents to generate context-aware answers."
+    },
+    {
+        "question": "What are the practical applications of Artificial Intelligence?",
+        "expected_answer": "AI is used in healthcare, education, agriculture, banking and finance, and transportation."
+    },
+    {
+        "question": "How does RAG work?",
+        "expected_answer": "RAG retrieves relevant information from external documents and uses that information to generate answers."
+    },
+    {
+        "question": "What is ChromaDB used for?",
+        "expected_answer": "ChromaDB stores and searches document embeddings."
+    },
+    {
+        "question": "What are embeddings in AI?",
+        "expected_answer": "Embeddings convert text into vectors that can be used for semantic similarity search."
+    }
+]

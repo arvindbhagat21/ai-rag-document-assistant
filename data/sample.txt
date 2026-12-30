@@ -1,0 +1,9 @@
+Artificial Intelligence (AI) is a field of computer science that focuses on creating intelligent machines.
+
+Retrieval-Augmented Generation (RAG) is an AI technique that combines information retrieval with large language models.
+
+RAG retrieves relevant information from external documents and uses that information to generate accurate and context-aware answers.
+
+ChromaDB is a vector database used to store and search document embeddings.
+
+Embeddings convert text into numerical vectors so that computers can understand semantic similarities between texts.

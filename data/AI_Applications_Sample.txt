@@ -1,0 +1,41 @@
+Document 2: Practical Applications of Artificial Intelligence
+
+Artificial Intelligence is used in many industries to automate tasks, analyze information, and support decision-making.
+
+1. Healthcare
+AI systems can help doctors analyze medical images, organize patient information, and identify patterns in large datasets. These systems support medical professionals but should not replace clinical judgment.
+
+2. Education
+AI-powered learning tools can explain concepts, generate practice questions, and adapt learning materials to a student's progress.
+
+3. Agriculture
+AI can support crop monitoring, weather-based planning, pest detection, and more efficient use of water and fertilizers.
+
+4. Banking and Finance
+Banks use AI to identify unusual transactions, detect possible fraud, automate customer support, and assess financial risks.
+
+5. Transportation
+AI is used in traffic prediction, route optimization, driver-assistance systems, and logistics planning.
+
+Benefits and Limitations
+AI can improve speed, consistency, and efficiency. However, AI systems may make mistakes, reflect bias in their data, or expose private information if they are not designed and managed carefully. Human oversight, reliable data, security, and regular evaluation are important.
+
+Conclusion
+Artificial Intelligence can improve services across many sectors when it is used responsibly. Its results should be checked, especially when decisions affect people's safety, rights, or well-being.
+Document 3: RAG and Related Technologies
+
+Retrieval-Augmented Generation (RAG)
+
+RAG combines information retrieval with large language models. It retrieves relevant information from external documents and uses that information to generate accurate, context-aware answers.
+
+How RAG Works
+
+RAG first loads documents and splits them into smaller chunks. It converts these chunks into embeddings and stores them in a vector database. When a user asks a question, the system retrieves relevant chunks and provides them to the language model to generate an answer.
+
+ChromaDB
+
+ChromaDB is a vector database used to store and search document embeddings. It helps retrieve relevant information based on semantic similarity.
+
+Embeddings in AI
+
+Embeddings convert text into numerical vectors. These vectors represent the meaning of text and help AI systems perform semantic similarity searches.
